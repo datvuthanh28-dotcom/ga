@@ -1,0 +1,7 @@
+/data/
+/deploy/cloudflared.exe
+.env
+node_modules/
+tests/test-db-*/
+*.sqlite*
+*.key
